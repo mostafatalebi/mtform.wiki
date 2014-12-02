@@ -12,7 +12,6 @@ It is enough to just add a script tag `<script type='text/javascript' src='mtfor
 Or you may pass a default form Element to the constructor, which adds all the components into it. However you can edit it later with `setContainer()` method.
 
 `var formContainer = document.getElementById("main-form");`
-
 `var mtform = new MTFormInit(formContainer);`
 
 
