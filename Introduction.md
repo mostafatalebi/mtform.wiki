@@ -19,7 +19,12 @@ Your form must be place somewhere, all you should do is to use a custom CSS sele
 
 Let's create simple login form:
 
-`$mtf.setContainer("#form_wrapper").Form("login_form", { action : 'http://site.com/login', method : 'POST' }).Input("username", { placeholder : "Your Username"}).Password("password", { placeholder : "Your Password"}).Submit("login", "Login!").Make();`
+`$mtf.setContainer("#form_wrapper")
+.Form("login_form", { action : 'http://site.com/login', method : 'POST' })
+.Input("username", { placeholder : "Your Username"})
+.Password("password", { placeholder : "Your Password"})
+.Submit("login", "Login!")
+.Make();`
 
 With the above statement you will have a form which logs into your application.
 
