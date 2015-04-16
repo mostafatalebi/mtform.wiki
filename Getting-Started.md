@@ -13,3 +13,5 @@ Rewrite last code to:
 
 `$mtf.Form("", { id : 'main-form' }).Input("username").VAdd("email").Password("password").VAdd("min", 6).VBind().Submit("submit", { id: "submit" }).Make().VEventize().;`
 `$mtf.Ajax( { url : "form-processor.php", type : "post"}, "click", "#main-form", "#submit");`
+
+The above code creates a login form with two inputs and one submit button. Each input is then bound to a rule. Eventually the form can be sent via AJAX definition.
